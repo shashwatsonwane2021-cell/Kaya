@@ -1,0 +1,10 @@
+{
+  "name": "Kaya — Personal Voice AI Assistant",
+  "description": "A futuristic JARVIS-style multilingual personal voice AI assistant for Hindi, Marathi, and English with real-time voice-to-voice conversation, natural female Hindi speech, and daily task management.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
